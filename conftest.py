@@ -14,7 +14,7 @@ def driver():
     options = Options()
     options.add_argument("--window-size=1300,1200")
     driver = webdriver.Chrome(options=options)
-    driver.get(Urls.url_main_paige)
+    driver.get(Urls.url_main_page)
     yield driver
     driver.quit()
 

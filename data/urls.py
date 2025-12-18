@@ -1,6 +1,6 @@
 class Urls:
     # Основная страница
-    url_main_paige = "https://stellarburgers.education-services.ru"
+    url_main_page = "https://stellarburgers.education-services.ru"
 
     # Ссылка на страницу входа
     url_login = "https://stellarburgers.education-services.ru/login"
